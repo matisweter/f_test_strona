@@ -1,0 +1,5 @@
+[functions.latest-video]
+verify_jwt = false
+
+[functions.podcast-episodes]
+verify_jwt = false

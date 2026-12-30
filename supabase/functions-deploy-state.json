@@ -1,0 +1,13 @@
+{
+  "projectId": "72471552",
+  "functions": {
+    "latest-video": {
+      "hasChanged": false,
+      "hash": "99d84222ed91c9b779e6241812b774c2b779e3f1b8f873d096284a51c0b1b45f"
+    },
+    "podcast-episodes": {
+      "hasChanged": false,
+      "hash": "aeff5f4f8bbe5b4e7e87a5fa5a9c94b1a2ab2edaa8023bb0bbb52866d2c948de"
+    }
+  }
+}
